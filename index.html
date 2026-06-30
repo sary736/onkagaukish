@@ -1,0 +1,148 @@
+﻿<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Өмірсерік & Гаухар | Үйлену тойына шақыру</title>
+    <link rel="stylesheet" href="styles.css?v=readable-2" />
+  </head>
+  <body>
+    <main class="invite-app">
+      <section class="hero" id="top">
+        <img class="hero-photo" src="assets/photo-03.jpg" alt="Өмірсерік пен Гаухар" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="kicker">Үйлену тойына шақыру</p>
+          <h1>Өмірсерік <span>&</span> Гаухар</h1>
+          <p class="parents">Ата-анасы: Барысбек, Айман</p>
+          <div class="hero-actions">
+            <button class="music-inline" type="button" aria-label="Музыканы қосу немесе өшіру"><span class="music-mark">♪</span><span>Әуен</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section-pad">
+        <div class="section-inner">
+          <p class="kicker dark">Құрметті қонақтар</p>
+          <h2>Сіздерді ақ дастарханымыздың қадірлі қонағы болуға шақырамыз</h2>
+          <p>
+            Өміріміздегі ең қуанышты күндердің бірін сіздермен бірге бөліскіміз келеді.
+            Шаңырағымыздың қуанышына ортақтасып, ақ тілектеріңізді арнасаңыздар,
+            қуанышымыз еселене түсер еді.
+          </p>
+        </div>
+      </section>
+
+      <section class="details section-pad" id="details">
+        <div class="section-inner">
+          <p class="kicker light">Той мәліметтері</p>
+                    <div class="countdown" aria-label="Тойға дейін қалған уақыт">
+            <div><strong data-countdown="days">00</strong><span>күн</span></div>
+            <div><strong data-countdown="hours">00</strong><span>сағат</span></div>
+            <div><strong data-countdown="minutes">00</strong><span>минут</span></div>
+            <div><strong data-countdown="seconds">00</strong><span>секунд</span></div>
+          </div><div class="detail-card main-date">
+            <span>Күні мен уақыты</span>
+            <strong>22 шілде 2026</strong>
+            <em>17:00</em>
+          </div>
+          <div class="detail-card">
+            <span>Өтетін орны</span>
+            <strong>Баян-Өлгий қаласы<br />Алтын-Орда той сарайы</strong>
+          </div>
+          <a class="button map" href="https://maps.app.goo.gl/msM4ZgQtXPXray32A" target="_blank" rel="noreferrer">Картадан көру</a>
+        </div>
+      </section>
+
+      <section class="portrait-section section-pad">
+        <figure class="portrait-frame">
+          <img src="assets/photo-02.jpg" alt="Қалыңдық пен күйеу" />
+        </figure>
+        <div class="section-inner compact">
+          <p class="kicker dark">Ақ тілекпен</p>
+          <h2>Екі жүрек, бір бақытты жол</h2>
+          <p>
+            Осы кеште сіздердің жылы жүздеріңіз бен ізгі тілектеріңіз біз үшін ең бағалы сый болады.
+          </p>
+        </div>
+      </section>
+
+      <section class="gallery" aria-label="Фотогалерея">
+        <img src="assets/photo-01.jpg" alt="Өмірсерік пен Гаухар" />
+        <img src="assets/photo-04.jpg" alt="Той фотосы" />
+        <img src="assets/photo-05.jpg" alt="Табиғат аясындағы жұп" />
+        <img src="assets/photo-06.jpg" alt="Салтанатты фотосессия" />
+      </section>
+
+
+      <section class="survey section-pad" id="survey">
+        <div class="section-inner survey-card">
+          <p class="kicker dark">Сауалнама</p>
+          <h2>Тойға қатысасыз ба?</h2>
+          <form class="rsvp-form">
+            <label class="field">
+              <span>Аты-жөніңіз</span>
+              <input type="text" name="guestName" placeholder="Атыңызды жазыңыз" required />
+            </label>
+
+            <div class="field">
+              <span>Қатысу жауабыңыз</span>
+              <div class="choice-grid">
+                <label><input type="radio" name="attendance" value="Келемін" required /> <span>Келемін</span></label>
+                <label><input type="radio" name="attendance" value="Келе алмаймын" /> <span>Келе алмаймын</span></label>
+              </div>
+            </div>
+
+            <label class="field">
+              <span>Қонақ саны</span>
+              <select name="guestCount">
+                <option value="1">1 адам</option>
+                <option value="2">2 адам</option>
+                <option value="3">3 адам</option>
+                <option value="4">4 адам</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Тілегіңіз</span>
+              <textarea name="message" rows="4" placeholder="Жылы тілегіңізді қалдырыңыз"></textarea>
+            </label>
+
+            <button class="button primary survey-submit" type="submit">Жіберу</button>
+            <p class="survey-note" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="wish-wall" aria-live="polite">
+            <div class="wish-wall-head">
+              <p class="kicker dark">Қонақтар тілегі</p>
+              <span class="database-status">Ортақ база дайындалуда</span>
+            </div>
+            <div class="wish-list" data-empty="Әзірге тілек жоқ. Алғашқы болып тілек қалдырыңыз."></div>
+          </div>
+        </div>
+      </section>
+      <section class="closing section-pad">
+        <div class="section-inner">
+          <p class="kicker dark">Қуанышымызға ортақ болыңыз</p>
+          <h2>Тойымызда жүздескенше</h2>
+          <p>Ізгі тілекпен, Барысбек және Айман отбасы.</p>
+          <a class="button primary dark-button" href="#top">Жоғарыға қайту</a>
+        </div>
+      </section>
+    </main>
+
+    <audio id="wedding-music" src="assets/music.mp3" preload="auto" autoplay loop></audio>
+    <script src="firebase-config.js?v=google-sheet-2"></script>
+    <script src="script.js?v=google-sheet-2"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
